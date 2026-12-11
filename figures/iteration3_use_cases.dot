@@ -1,0 +1,17 @@
+digraph UseCases {
+ graph [rankdir=LR, bgcolor="white", fontname="Times New Roman", fontsize=14, nodesep=.18, ranksep=.65, pad=.15];
+ node [fontname="Times New Roman", fontsize=14, color="black", fontcolor="black", margin=".16,.08"];
+ edge [dir=none, color="black", penwidth=1];
+ analyst [shape=plaintext, label="«actor»\nAnalyst"];
+ subgraph cluster_app {
+  label="CivicInsight Cyber"; color="black"; margin=18;
+  node [shape=ellipse];
+  search [label="US01\nSearch published records"];
+  detail [label="US02\nInspect record and evidence"];
+  filter [label="US03\nApply combined filters"];
+  export [label="US06\nExport every matching record"];
+  kev [label="US07\nReview dated KEV evidence"];
+  epss [label="US08\nReview dated EPSS estimates"];
+ }
+ analyst -> {search detail filter export kev epss};
+}

@@ -1,0 +1,14 @@
+{
+  "source": "NIST National Vulnerability Database API 2.0",
+  "source_url": "https://services.nvd.nist.gov/rest/json/cves/2.0?pubStartDate=2024-01-01T00:00:00.000&pubEndDate=2024-01-02T23:59:59.999&resultsPerPage=2000",
+  "published_start_utc": "2024-01-01T00:00:00.000",
+  "published_end_utc": "2024-01-02T23:59:59.999",
+  "retrieved_date_utc": "2026-10-26",
+  "api_response_timestamp": "2026-10-26T15:20:37.635",
+  "sha256": "221e824ef82d7b250ba70deef59b8aa37dd7d8f02adee81109b0192347391546",
+  "raw_records": 119,
+  "rejected_excluded": 2,
+  "usable_records": 117,
+  "scope": "Historical two-day cohort, not a current threat feed or representative population sample",
+  "attribution": "This product uses data from the NVD API but is not endorsed or certified by the NVD."
+}

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="970" viewBox="0 0 1040 970">
+<rect width="1040" height="970" fill="white"/>
+<g stroke="black" fill="none" stroke-width="1.5">
+<rect x="30" y="20" width="200" height="60"/>
+<line x1="130" y1="80" x2="130" y2="940" stroke-dasharray="8 8"/>
+<rect x="420" y="20" width="200" height="60"/>
+<line x1="520" y1="80" x2="520" y2="940" stroke-dasharray="8 8"/>
+<rect x="810" y="20" width="200" height="60"/>
+<line x1="910" y1="80" x2="910" y2="940" stroke-dasharray="8 8"/>
+</g><g font-family="Times New Roman, serif" font-size="26" fill="black" text-anchor="middle">
+<text x="130" y="59">Browser</text>
+<text x="520" y="59">FastAPI</text>
+<text x="910" y="59">SQLite</text>
+</g>
+<line x1="130" y1="145" x2="520" y2="145" stroke="black" stroke-width="1.7"/>
+<polygon points="520,145 508,139 508,151" fill="black"/>
+<text x="325.0" y="133" font-family="Times New Roman, serif" font-size="24" text-anchor="middle" fill="black">1 List and chart requests</text>
+<line x1="520" y1="213" x2="910" y2="213" stroke="black" stroke-width="1.7"/>
+<polygon points="910,213 898,207 898,219" fill="black"/>
+<text x="715.0" y="201" font-family="Times New Roman, serif" font-size="24" text-anchor="middle" fill="black">2 Separate filtered reads</text>
+<line x1="910" y1="281" x2="520" y2="281" stroke="black" stroke-width="1.7" stroke-dasharray="8 6"/>
+<polygon points="520,281 532,275 532,287" fill="black"/>
+<text x="715.0" y="269" font-family="Times New Roman, serif" font-size="24" text-anchor="middle" fill="black">3 Rows counts and evidence</text>
+<line x1="520" y1="349" x2="130" y2="349" stroke="black" stroke-width="1.7" stroke-dasharray="8 6"/>
+<polygon points="130,349 142,343 142,355" fill="black"/>
+<text x="325.0" y="337" font-family="Times New Roman, serif" font-size="24" text-anchor="middle" fill="black">4 Two JSON responses</text>
+<line x1="130" y1="417" x2="520" y2="417" stroke="black" stroke-width="1.7"/>
+<polygon points="520,417 508,411 508,423" fill="black"/>
+<text x="325.0" y="405" font-family="Times New Roman, serif" font-size="24" text-anchor="middle" fill="black">5 Open CVE details</text>
+<line x1="520" y1="485" x2="910" y2="485" stroke="black" stroke-width="1.7"/>
+<polygon points="910,485 898,479 898,491" fill="black"/>
+<text x="715.0" y="473" font-family="Times New Roman, serif" font-size="24" text-anchor="middle" fill="black">6 CVE and evidence lookup</text>
+<line x1="910" y1="553" x2="520" y2="553" stroke="black" stroke-width="1.7" stroke-dasharray="8 6"/>
+<polygon points="520,553 532,547 532,559" fill="black"/>
+<text x="715.0" y="541" font-family="Times New Roman, serif" font-size="24" text-anchor="middle" fill="black">7 Record and source dates</text>
+<line x1="520" y1="621" x2="130" y2="621" stroke="black" stroke-width="1.7" stroke-dasharray="8 6"/>
+<polygon points="130,621 142,615 142,627" fill="black"/>
+<text x="325.0" y="609" font-family="Times New Roman, serif" font-size="24" text-anchor="middle" fill="black">8 Detail JSON</text>
+<line x1="130" y1="689" x2="520" y2="689" stroke="black" stroke-width="1.7"/>
+<polygon points="520,689 508,683 508,695" fill="black"/>
+<text x="325.0" y="677" font-family="Times New Roman, serif" font-size="24" text-anchor="middle" fill="black">9 Export with same filters</text>
+<line x1="520" y1="757" x2="910" y2="757" stroke="black" stroke-width="1.7"/>
+<polygon points="910,757 898,751 898,763" fill="black"/>
+<text x="715.0" y="745" font-family="Times New Roman, serif" font-size="24" text-anchor="middle" fill="black">10 All matching rows</text>
+<line x1="910" y1="825" x2="520" y2="825" stroke="black" stroke-width="1.7" stroke-dasharray="8 6"/>
+<polygon points="520,825 532,819 532,831" fill="black"/>
+<text x="715.0" y="813" font-family="Times New Roman, serif" font-size="24" text-anchor="middle" fill="black">11 Rows and provenance</text>
+<line x1="520" y1="893" x2="130" y2="893" stroke="black" stroke-width="1.7" stroke-dasharray="8 6"/>
+<polygon points="130,893 142,887 142,899" fill="black"/>
+<text x="325.0" y="881" font-family="Times New Roman, serif" font-size="24" text-anchor="middle" fill="black">12 CSV without pagination</text>
+</svg>

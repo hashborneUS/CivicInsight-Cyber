@@ -1,0 +1,21 @@
+digraph Classes {
+ graph [rankdir=TB, bgcolor="white", fontname="Times New Roman", fontsize=12, ranksep=.7, nodesep=.75, pad=.18, splines=polyline];
+ node [shape=record, fontname="Times New Roman", fontsize=12, color="black", fontcolor="black", margin=".12,.08", width=2.15];
+ edge [fontname="Times New Roman", fontsize=11, dir=none, color="black", labeldistance=1.8];
+ V [shape=plain, label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="8"><TR><TD BORDER="1"><B>Vulnerability</B></TD></TR><TR><TD ALIGN="LEFT">cve_id : string PK<BR ALIGN="LEFT"/>severity : string<BR ALIGN="LEFT"/>score : float or null<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+ M [shape=plain, label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="8"><TR><TD BORDER="1"><B>CVSSMetric</B></TD></TR><TR><TD ALIGN="LEFT">id : integer PK<BR ALIGN="LEFT"/>cve_id : string FK<BR ALIGN="LEFT"/>version : string<BR ALIGN="LEFT"/>payload : JSON<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+ K [shape=plain, label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="8"><TR><TD BORDER="1"><B>KevEvidence</B></TD></TR><TR><TD ALIGN="LEFT">cve_id : string PK FK<BR ALIGN="LEFT"/>run_id : integer FK<BR ALIGN="LEFT"/>date_added : date<BR ALIGN="LEFT"/>required_action : string<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+ R [shape=plain, label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="8"><TR><TD BORDER="1"><B>EnrichmentRun</B></TD></TR><TR><TD ALIGN="LEFT">id : integer PK<BR ALIGN="LEFT"/>provider : string<BR ALIGN="LEFT"/>source_date : string<BR ALIGN="LEFT"/>source_sha256 : string<BR ALIGN="LEFT"/>matched_records : integer<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+ E [shape=plain, label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="8"><TR><TD BORDER="1"><B>EpssScore</B></TD></TR><TR><TD ALIGN="LEFT">cve_id : string PK FK<BR ALIGN="LEFT"/>run_id : integer FK<BR ALIGN="LEFT"/>probability : float<BR ALIGN="LEFT"/>percentile : float<BR ALIGN="LEFT"/>score_date : date<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+ I [shape=plain, label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="8"><TR><TD BORDER="1"><B>IngestionRun</B></TD></TR><TR><TD ALIGN="LEFT">id : integer PK<BR ALIGN="LEFT"/>source_sha256 : string<BR ALIGN="LEFT"/>imported_at : string<BR ALIGN="LEFT"/>inserted : integer<BR ALIGN="LEFT"/>rejected : integer<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+ {rank=same; V; M;}
+ {rank=same; K; R;}
+ {rank=same; E; I;}
+ V -> K [style=invis, weight=30]; K -> E [style=invis, weight=30];
+ M -> R [style=invis, weight=30]; R -> I [style=invis, weight=30];
+ V -> M [taillabel="1", headlabel="0..*", constraint=false];
+ V -> K [taillabel="1", headlabel="0..1", constraint=false];
+ V -> E [taillabel="1", headlabel="0..1", constraint=false];
+ R -> K [taillabel="1", headlabel="0..*", constraint=false];
+ R -> E [taillabel="1", headlabel="0..*", constraint=false];
+}
